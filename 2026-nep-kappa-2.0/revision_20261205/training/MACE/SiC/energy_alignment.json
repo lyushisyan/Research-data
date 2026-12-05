@@ -1,0 +1,13 @@
+{
+  "method": "training-only model-aware energy-offset reestimation",
+  "rank": 1,
+  "composition": "Si:C=1:1",
+  "common_per_atom_shift_eV": -0.0013686541591740012,
+  "E0s": {
+    "6": -1.264186664159174,
+    "14": -0.827200564159174
+  },
+  "training_structures": 100,
+  "validation_or_test_labels_used": false,
+  "gauge": "Equal per-atom correction assigned to C and Si. Fixed-stoichiometry data determine their sum, not individual isolated-atom energies."
+}

@@ -1,0 +1,28 @@
+# 基本设置
+type 2 C Si
+version 4
+
+# 截断参数，默认为 8 8
+cutoff 6 5
+
+# 描述符参数，默认为 4 4，8 8，4 2 0
+n_max 4 4
+basis_size 8 8
+l_max 4 2 1
+
+# 神经网络参数（ANN）
+neuron 80
+
+# 正则化权重
+lambda_1 0
+
+# 损失函数权重
+lambda_e 1.0
+lambda_f 1.0
+lambda_v 0.1
+
+# 训练参数
+batch 5000
+population 50
+generation 10000000
+# zbl 2

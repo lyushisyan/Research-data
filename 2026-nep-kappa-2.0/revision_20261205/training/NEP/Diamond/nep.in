@@ -1,0 +1,17 @@
+type       	1 C
+version     4
+#zbl         4
+#use_typewise_cutoff_zbl 0.7
+cutoff     	6 4
+n_max      	8 8
+basis_size	6 6
+l_max      	4 2 0
+neuron     	80
+# lambda_1  0.05
+# lambda_2	0.05
+lambda_e	1.0  
+lambda_f	1.0
+lambda_v	0.1
+batch       1000
+population	50
+generation	100000

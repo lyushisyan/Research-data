@@ -1,0 +1,5 @@
+quantity,value,unit
+temperature_K,300,K
+thermal_conductivity_W_m_K,2643.0148238762317,W/(m K)
+volumetric_heat_capacity_J_m3_K,1875708.6531121393,J/(m3 K)
+diffusivity_m2_s,0.0014090753483975206,m2/s

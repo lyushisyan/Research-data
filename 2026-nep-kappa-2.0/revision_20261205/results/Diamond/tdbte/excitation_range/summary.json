@@ -1,0 +1,373 @@
+{
+  "status": "PASSED_ALL_CASES_NATIVE_NUMERICAL_CHANNEL_AND_ENTROPY_CHECKS",
+  "mesh": [
+    11,
+    11,
+    11
+  ],
+  "temperature_K": 300,
+  "energy_density_J_cm3": 1.93,
+  "duration_ps": 20,
+  "cases": [
+    {
+      "tag": "sigma-0p20",
+      "kind": "gaussian",
+      "sigma_over_GammaX": 0.2,
+      "cutoff_over_GammaX": 0.6,
+      "role": "rerun Figure7 baseline"
+    },
+    {
+      "tag": "sigma-0p1",
+      "kind": "gaussian",
+      "sigma_over_GammaX": 0.1,
+      "cutoff_over_GammaX": 0.30000000000000004
+    },
+    {
+      "tag": "sigma-0p15",
+      "kind": "gaussian",
+      "sigma_over_GammaX": 0.15,
+      "cutoff_over_GammaX": 0.44999999999999996
+    },
+    {
+      "tag": "sigma-0p3",
+      "kind": "gaussian",
+      "sigma_over_GammaX": 0.3,
+      "cutoff_over_GammaX": 0.8999999999999999
+    },
+    {
+      "tag": "sigma-0p4",
+      "kind": "gaussian",
+      "sigma_over_GammaX": 0.4,
+      "cutoff_over_GammaX": 1.2000000000000002
+    },
+    {
+      "tag": "full-BZ",
+      "kind": "uniform-relative-optical",
+      "sigma_over_GammaX": null,
+      "cutoff_over_GammaX": null
+    }
+  ],
+  "metrics": {
+    "sigma-0p20": {
+      "initial_condition": {
+        "kind": "Gamma-centered truncated isotropic optical Gaussian",
+        "sigma_over_GammaX": 0.2,
+        "cutoff_over_GammaX": 0.6,
+        "sigma_per_A": 0.35023938746179917,
+        "cutoff_per_A": 1.0507181623853974,
+        "q_units": "angular wavevector including 2*pi, rad/Angstrom",
+        "optical_branch_indices": [
+          3,
+          4,
+          5
+        ],
+        "injected_energy_density_J_cm3": 1.93,
+        "injected_energy_eV_per_primitive_cell": 0.00013909821663108396,
+        "primitive_volume_A3": 11.547145726289788,
+        "peak_relative_occupation": 4.016369036198648,
+        "active_qpoints": 307,
+        "Gamma_equilibrium_optical_occupation": [
+          0.0021559041198010408,
+          0.002155904119801037,
+          0.0021559041198010347
+        ],
+        "Gamma_initial_optical_occupation": [
+          0.01081481067158304,
+          0.010814810671583021,
+          0.010814810671583009
+        ],
+        "mode_order": "native builder grid_addresses and mode_branch_indices; no inferred NPZ ordering",
+        "case": "sigma-0p20",
+        "envelope_effective_qpoints": 112.19621228070899,
+        "energy_effective_qpoints": 122.25973962901284,
+        "energy_weighted_RMS_q_over_GammaX": 0.34072054744243485,
+        "active_q_fraction": 0.23065364387678436
+      },
+      "t50_ps": 4.278324082417626,
+      "t90_Bose_ps": 9.505486320418465,
+      "Bose_temperature_K": 301.025504912204,
+      "Bose_acoustic_partition": 0.7782205562793276,
+      "acoustic_energy_fraction_at_20ps": 0.7659609122306744,
+      "initial_entropy_distance_kB_per_cell": 0.0003939507105525101,
+      "remaining_entropy_fraction_20ps": 0.011792667624099935,
+      "initial_channel_entropy_share": [
+        1.3037114641224067e-30,
+        0.9999216872590339,
+        7.831274096612666e-05,
+        0.0
+      ],
+      "OOO_event_count": 0,
+      "max_energy_drift_fraction": 1.6076172900779244e-15,
+      "completion_sha256": "66701a98d3aa48c053ebaf86f5efe08360aa36b032cf7bb38dc2a568fc94e23b"
+    },
+    "sigma-0p1": {
+      "initial_condition": {
+        "kind": "Gamma-centered truncated isotropic optical Gaussian",
+        "sigma_over_GammaX": 0.1,
+        "cutoff_over_GammaX": 0.30000000000000004,
+        "sigma_per_A": 0.17511969373089958,
+        "cutoff_per_A": 0.5253590811926988,
+        "q_units": "angular wavevector including 2*pi, rad/Angstrom",
+        "optical_branch_indices": [
+          3,
+          4,
+          5
+        ],
+        "injected_energy_density_J_cm3": 1.93,
+        "injected_energy_eV_per_primitive_cell": 0.00013909821663108394,
+        "primitive_volume_A3": 11.547145726289788,
+        "peak_relative_occupation": 35.95521497115337,
+        "active_qpoints": 27,
+        "Gamma_equilibrium_optical_occupation": [
+          0.0021559041198010408,
+          0.002155904119801037,
+          0.0021559041198010347
+        ],
+        "Gamma_initial_optical_occupation": [
+          0.07967190020444265,
+          0.0796719002044425,
+          0.07967190020444241
+        ],
+        "mode_order": "native builder grid_addresses and mode_branch_indices; no inferred NPZ ordering",
+        "case": "sigma-0p1",
+        "envelope_effective_qpoints": 12.61841061570974,
+        "energy_effective_qpoints": 12.887849261790613,
+        "energy_weighted_RMS_q_over_GammaX": 0.16011353785929172,
+        "active_q_fraction": 0.0202854996243426
+      },
+      "t50_ps": 3.313489868740622,
+      "t90_Bose_ps": 6.847474589254245,
+      "Bose_temperature_K": 301.025504912204,
+      "Bose_acoustic_partition": 0.7782205562793277,
+      "acoustic_energy_fraction_at_20ps": 0.7764235964490864,
+      "initial_entropy_distance_kB_per_cell": 0.0014668093861631884,
+      "remaining_entropy_fraction_20ps": 0.005658755317893422,
+      "initial_channel_entropy_share": [
+        3.755625565869074e-31,
+        0.9999950722011333,
+        4.927798866871099e-06,
+        0.0
+      ],
+      "OOO_event_count": 0,
+      "max_energy_drift_fraction": 6.369574565990565e-15,
+      "completion_sha256": "91ba724e3af6de9bea4252c6001fd81dc4e3eff3c19c7bf33b2b3687c3681c58"
+    },
+    "sigma-0p15": {
+      "initial_condition": {
+        "kind": "Gamma-centered truncated isotropic optical Gaussian",
+        "sigma_over_GammaX": 0.15,
+        "cutoff_over_GammaX": 0.44999999999999996,
+        "sigma_per_A": 0.26267954059634935,
+        "cutoff_per_A": 0.788038621789048,
+        "q_units": "angular wavevector including 2*pi, rad/Angstrom",
+        "optical_branch_indices": [
+          3,
+          4,
+          5
+        ],
+        "injected_energy_density_J_cm3": 1.93,
+        "injected_energy_eV_per_primitive_cell": 0.00013909821663108394,
+        "primitive_volume_A3": 11.547145726289788,
+        "peak_relative_occupation": 9.883750925606734,
+        "active_qpoints": 137,
+        "Gamma_equilibrium_optical_occupation": [
+          0.0021559041198010408,
+          0.002155904119801037,
+          0.0021559041198010347
+        ],
+        "Gamma_initial_optical_occupation": [
+          0.023464323459403948,
+          0.023464323459403906,
+          0.02346432345940388
+        ],
+        "mode_order": "native builder grid_addresses and mode_branch_indices; no inferred NPZ ordering",
+        "case": "sigma-0p15",
+        "envelope_effective_qpoints": 47.70035919300445,
+        "energy_effective_qpoints": 50.157330642472054,
+        "energy_weighted_RMS_q_over_GammaX": 0.254272943463499,
+        "active_q_fraction": 0.10293012772351616
+      },
+      "t50_ps": 3.6999298930734774,
+      "t90_Bose_ps": 7.846107455143882,
+      "Bose_temperature_K": 301.025504912204,
+      "Bose_acoustic_partition": 0.7782205562793277,
+      "acoustic_energy_fraction_at_20ps": 0.774109474016167,
+      "initial_entropy_distance_kB_per_cell": 0.0007207120480816953,
+      "remaining_entropy_fraction_20ps": 0.008364854217970204,
+      "initial_channel_entropy_share": [
+        7.2160474101486435e-31,
+        0.9999710241001271,
+        2.8975899873020584e-05,
+        0.0
+      ],
+      "OOO_event_count": 0,
+      "max_energy_drift_fraction": 2.7767935010436883e-15,
+      "completion_sha256": "6891fa320d745b5247dd75f4e9cf526a5921b09464e64b9819b894d8ce41aa27"
+    },
+    "sigma-0p3": {
+      "initial_condition": {
+        "kind": "Gamma-centered truncated isotropic optical Gaussian",
+        "sigma_over_GammaX": 0.3,
+        "cutoff_over_GammaX": 0.8999999999999999,
+        "sigma_per_A": 0.5253590811926987,
+        "cutoff_per_A": 1.576077243578096,
+        "q_units": "angular wavevector including 2*pi, rad/Angstrom",
+        "optical_branch_indices": [
+          3,
+          4,
+          5
+        ],
+        "injected_energy_density_J_cm3": 1.93,
+        "injected_energy_eV_per_primitive_cell": 0.00013909821663108394,
+        "primitive_volume_A3": 11.547145726289788,
+        "peak_relative_occupation": 1.0733274794872414,
+        "active_qpoints": 965,
+        "Gamma_equilibrium_optical_occupation": [
+          0.0021559041198010408,
+          0.002155904119801037,
+          0.0021559041198010347
+        ],
+        "Gamma_initial_optical_occupation": [
+          0.004469895254723251,
+          0.004469895254723244,
+          0.004469895254723239
+        ],
+        "mode_order": "native builder grid_addresses and mode_branch_indices; no inferred NPZ ordering",
+        "case": "sigma-0p3",
+        "envelope_effective_qpoints": 374.21299202122185,
+        "energy_effective_qpoints": 443.2034079543809,
+        "energy_weighted_RMS_q_over_GammaX": 0.5187102365269013,
+        "active_q_fraction": 0.7250187828700225
+      },
+      "t50_ps": 5.869322318257208,
+      "t90_Bose_ps": 14.58767061221684,
+      "Bose_temperature_K": 301.025504912204,
+      "Bose_acoustic_partition": 0.7782205562793277,
+      "acoustic_energy_fraction_at_20ps": 0.734916150609656,
+      "initial_entropy_distance_kB_per_cell": 0.00012884868391220146,
+      "remaining_entropy_fraction_20ps": 0.020935066586815425,
+      "initial_channel_entropy_share": [
+        4.172054358255644e-30,
+        0.9997692723061146,
+        0.0002307276938854158,
+        0.0
+      ],
+      "OOO_event_count": 0,
+      "max_energy_drift_fraction": 1.2909653996080306e-15,
+      "completion_sha256": "c7cfaa7961777992cfc12fc6d3c2511d4c9363dfd5805c3d9f45bd01596b7cd9"
+    },
+    "sigma-0p4": {
+      "initial_condition": {
+        "kind": "Gamma-centered truncated isotropic optical Gaussian",
+        "sigma_over_GammaX": 0.4,
+        "cutoff_over_GammaX": 1.2000000000000002,
+        "sigma_per_A": 0.7004787749235983,
+        "cutoff_per_A": 2.1014363247707952,
+        "q_units": "angular wavevector including 2*pi, rad/Angstrom",
+        "optical_branch_indices": [
+          3,
+          4,
+          5
+        ],
+        "injected_energy_density_J_cm3": 1.93,
+        "injected_energy_eV_per_primitive_cell": 0.00013909821663108388,
+        "primitive_volume_A3": 11.547145726289788,
+        "peak_relative_occupation": 0.450139079260528,
+        "active_qpoints": 1331,
+        "Gamma_equilibrium_optical_occupation": [
+          0.0021559041198010408,
+          0.002155904119801037,
+          0.0021559041198010347
+        ],
+        "Gamma_initial_optical_occupation": [
+          0.0031263608152622604,
+          0.0031263608152622547,
+          0.0031263608152622517
+        ],
+        "mode_order": "native builder grid_addresses and mode_branch_indices; no inferred NPZ ordering",
+        "case": "sigma-0p4",
+        "envelope_effective_qpoints": 747.9112853937058,
+        "energy_effective_qpoints": 905.0103373041236,
+        "energy_weighted_RMS_q_over_GammaX": 0.6457476058297654,
+        "active_q_fraction": 1.0
+      },
+      "t50_ps": 7.054111053809266,
+      "t90_Bose_ps": 18.669170292394448,
+      "Bose_temperature_K": 301.025504912204,
+      "Bose_acoustic_partition": 0.778220556279328,
+      "acoustic_energy_fraction_at_20ps": 0.7087834230414879,
+      "initial_entropy_distance_kB_per_cell": 5.914305066054703e-05,
+      "remaining_entropy_fraction_20ps": 0.026897950854146122,
+      "initial_channel_entropy_share": [
+        9.709346258997327e-30,
+        0.9996960555671957,
+        0.00030394443280428265,
+        0.0
+      ],
+      "OOO_event_count": 0,
+      "max_energy_drift_fraction": 2.4479626917095684e-15,
+      "completion_sha256": "ac0b688e212878d585163dd3628c9246e750c80eef92be9a0417eba72250cd1a"
+    },
+    "full-BZ": {
+      "initial_condition": {
+        "kind": "Uniform relative optical excitation over full BZ",
+        "sigma_over_GammaX": null,
+        "cutoff_over_GammaX": null,
+        "sigma_per_A": null,
+        "cutoff_per_A": null,
+        "q_units": "angular wavevector including 2*pi, rad/Angstrom",
+        "optical_branch_indices": [
+          3,
+          4,
+          5
+        ],
+        "injected_energy_density_J_cm3": 1.93,
+        "injected_energy_eV_per_primitive_cell": 0.00013909821663108396,
+        "primitive_volume_A3": 11.547145726289788,
+        "peak_relative_occupation": 0.08666444444008946,
+        "active_qpoints": 1331,
+        "Gamma_equilibrium_optical_occupation": [
+          0.0021559041198010408,
+          0.002155904119801037,
+          0.0021559041198010347
+        ],
+        "Gamma_initial_optical_occupation": [
+          0.002342744352609698,
+          0.002342744352609694,
+          0.0023427443526096913
+        ],
+        "mode_order": "native builder grid_addresses and mode_branch_indices; no inferred NPZ ordering",
+        "case": "full-BZ",
+        "envelope_effective_qpoints": 1331.0,
+        "energy_effective_qpoints": 1291.6177299001833,
+        "energy_weighted_RMS_q_over_GammaX": 0.800364148361074,
+        "active_q_fraction": 1.0
+      },
+      "t50_ps": 8.599284392709547,
+      "t90_Bose_ps": null,
+      "Bose_temperature_K": 301.025504912204,
+      "Bose_acoustic_partition": 0.7782205562793278,
+      "acoustic_energy_fraction_at_20ps": 0.6727810593103879,
+      "initial_entropy_distance_kB_per_cell": 3.149784501053705e-05,
+      "remaining_entropy_fraction_20ps": 0.04810975892567378,
+      "initial_channel_entropy_share": [
+        2.174740035107157e-29,
+        0.9999998275087427,
+        1.72491257171265e-07,
+        0.0
+      ],
+      "OOO_event_count": 0,
+      "max_energy_drift_fraction": 1.1813551298299904e-15,
+      "completion_sha256": "474b872b75a9fb8f645af21ee6cff592151a98a5b29c3cdc048c8fd76476c0d7"
+    }
+  },
+  "plot_data_sha256": "05655f69e055b9ea4572ad27e1d02021f5dc8f881185aa0979d827420433daa2",
+  "source_sha256": {
+    "phono3py_disp.yaml": "a5528318585356ebd11da9c3ec2c57c72a5993beddc3a83132bec03849719292",
+    "fc2.hdf5": "859cd2325331d1fe05175fbd0ec1ec2faff3a40e449b7e0c3cd296a68dc55c6d",
+    "fc3.hdf5": "0346a7f781138e951491dec74c98d887e1e0e1a4f1fe0778ccc4aaf939a28371"
+  },
+  "plan_sha256": "4e3598818562bff8c27b37ab9985fa1c3628c52cb50e9e1fb8511d027ab9be27",
+  "physical_range_mesh_convergence_certified": false,
+  "narrow_profile_note": "sigma=0.10 excites only 27 native q points on 11^3; a separate spatial-q convergence check is required before claiming a continuum limit"
+}

@@ -1,5 +1,11 @@
 # NEP-kappa-2.0 Paper Data (2026)
 
+## Revised data
+
+The revised dataset is available in [`revision_20261205/`](revision_20261205/). It contains potentials, training records and transport data for 3C-SiC, BAs, Cs$_2$AgInCl$_6$ and diamond. The [revision README](revision_20261205/README.txt) lists the complete directory structure and file descriptions.
+
+## Original data
+
 Research data organized by material, calculation method, and temperature.
 
 - `potentials/`: Interatomic potentials, named `nep.txt` for each material.

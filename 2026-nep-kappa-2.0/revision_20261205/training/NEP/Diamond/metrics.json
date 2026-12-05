@@ -1,0 +1,73 @@
+{
+  "structures": 150,
+  "atoms": 32400,
+  "atom_count_distribution": {
+    "216": 150
+  },
+  "elements": {
+    "C": 32400
+  },
+  "model_sha256": "eb0a05f05a5a6c7dbbb75717c8ea091f1e33cdbbcdba1b341fdf402ea4bdfb41",
+  "dataset_sha256": "ef67ffccf5697e717c789def4914ad7dbb957b2fda10a173c9339b627cc32b40",
+  "dataset_role": "training; no independent held-out test set is represented",
+  "backend": "calorine.CPUNEP",
+  "prediction_source": "fresh evaluation of all structures with exact calculation checkpoint",
+  "NPZ_column_order": [
+    "DFT/reference",
+    "NEP"
+  ],
+  "out_column_order": "NEP block then DFT block",
+  "units": {
+    "energy": "eV/atom",
+    "force": "eV/Angstrom",
+    "virial": "eV/atom"
+  },
+  "virial_component_order": [
+    "xx",
+    "yy",
+    "zz",
+    "xy",
+    "yz",
+    "zx"
+  ],
+  "energy_offsets_fitted": false,
+  "outliers_removed": false,
+  "metrics": {
+    "energy": {
+      "samples": 150,
+      "rmse": 0.0004887114693139963,
+      "mae": 0.0004154746411769021,
+      "R2": 0.9998843452682985
+    },
+    "force": {
+      "samples": 97200,
+      "rmse": 0.03734743824327711,
+      "mae": 0.027465485124885603,
+      "R2": 0.999391643709349
+    },
+    "virial": {
+      "samples": 900,
+      "rmse": 0.005436201239601224,
+      "mae": 0.004118835750995263,
+      "R2": 0.9998991532178879
+    }
+  },
+  "loss_weights": {
+    "energy": 1.0,
+    "force": 1.0,
+    "virial": 0.1
+  },
+  "loss_segments": [
+    {
+      "id": 1,
+      "file": "loss/segment-01.out",
+      "first_source_line": 1,
+      "last_source_line": 1000,
+      "records": 1000,
+      "first_generation": 100,
+      "last_generation": 100000
+    }
+  ],
+  "final_model_RMSE_matches_last_loss_record": true,
+  "max_RMSE_difference_from_rounded_last_loss_record": 3.7987603987762325e-06
+}

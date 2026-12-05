@@ -1,0 +1,51 @@
+{
+  "meshes": {
+    "7": {
+      "t50_ps": 4.007981183379792,
+      "t90_Bose_ps": 8.638356621110654,
+      "acoustic_fraction_20ps": 0.772602413889555,
+      "Bose_acoustic_partition": 0.7768293578668053,
+      "Bose_temperature_K": 301.02973760699155,
+      "injected_energy_eV_cell": 0.00013909821663108394,
+      "numerical_checks_passed": true,
+      "channel_checks_passed": true,
+      "max_energy_drift_fraction": 4.177369170429759e-15
+    },
+    "9": {
+      "t50_ps": 4.197269575918753,
+      "t90_Bose_ps": 9.223578646907644,
+      "acoustic_fraction_20ps": 0.7688171023075432,
+      "Bose_acoustic_partition": 0.7780289473420748,
+      "Bose_temperature_K": 301.02671495051743,
+      "injected_energy_eV_cell": 0.00013909821663108394,
+      "numerical_checks_passed": true,
+      "channel_checks_passed": true,
+      "max_energy_drift_fraction": 2.8985826896859554e-15
+    },
+    "11": {
+      "t50_ps": 4.278324082417629,
+      "t90_Bose_ps": 9.505486320418472,
+      "acoustic_fraction_20ps": 0.7659609122306732,
+      "Bose_acoustic_partition": 0.7782205562793277,
+      "Bose_temperature_K": 301.025504912204,
+      "injected_energy_eV_cell": 0.00013909821663108396,
+      "numerical_checks_passed": true,
+      "channel_checks_passed": true,
+      "max_energy_drift_fraction": 1.668511884399058e-15
+    }
+  },
+  "pairs": {
+    "7-9": {
+      "max_branch_difference_pp": 0.8764680739823172,
+      "max_acoustic_difference_pp": 1.367765550732991,
+      "t50_change_percent": 4.722786457279238,
+      "t90_change_percent": 6.774691662610999
+    },
+    "9-11": {
+      "max_branch_difference_pp": 0.3461276660929158,
+      "max_acoustic_difference_pp": 0.5805922908184713,
+      "t50_change_percent": 1.9311246283515882,
+      "t90_change_percent": 3.0563806555207407
+    }
+  }
+}
